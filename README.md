@@ -1,4 +1,4 @@
-# Etherscan Skills
+npx skills add etherscan/skills --skill etherscan-flow# Etherscan Skills
 
 [Agent Skills](https://skills.sh) for working with [Etherscan](https://etherscan.io) and on-chain data. These skills let AI agents turn raw Etherscan API responses into structured, verifiable output — every address, amount, and transaction hash comes from a live API call, never invented.
 
